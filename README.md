@@ -1,9 +1,10 @@
 ## Hi there 👋
 
-I am David Carrascal
-- 🌱 I´m currently learning programming languajes such as python, html, css, java.
+I am David Carrascal, i am developer training 
 
-- 🤔 I’m passionale developing solutions that help improve and optimize processes.
+- 🌱 I´m currently learning programming languages such as python, html, css, java.
 
-- ⚡ Fun fact: I like drive and listen music for relaxing.
+- 🤔 I’m passionale about developing solutions that help improve and optimize processes.
+
+- ⚡ Fun fact: I like to drive and listen to relaxing music.
 
